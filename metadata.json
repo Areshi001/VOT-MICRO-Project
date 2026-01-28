@@ -1,0 +1,5 @@
+{
+  "name": "VitalSync",
+  "description": "A real-time IoT health dashboard visualizing BPM, SpO2, and call logs from an ESP32 wrist device, featuring time-segmented analytics.",
+  "requestFramePermissions": []
+}
